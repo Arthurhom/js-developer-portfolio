@@ -60,7 +60,18 @@
       "name": "Curso Ministrado na DIO para a criação de uma página de portfolio",
       "url": "https://github.com/Arthurhom/js-developer-portfolio",
       "github": true
+    },
+    {
+      "name": "Projeto em equipe da disciplina de Desenvolvimento WEB do curso de Ciencias da Computação da Newton Paiva",
+      "url": "https://github.com/ThiHS/studytree",
+      "github": true
+    },
+    {
+      "name": "Projeto pessoal de consumo da API comuninataria PSN para consulta de jogos e troféus na minha conta",
+      "url": "https://github.com/Arthurhom/PROGRAMACAO_1/tree/master/Projetos/WEB/psn-trofeus",
+      "github": true
     }
+
   ],
   "professionalExperience": [
     {
